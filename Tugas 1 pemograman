@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi</title>
+    <style>
+        /* Gaya dasar agar tampilan mendekati gambar */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .form-container {
+            border: 1px solid #000;
+            padding: 15px;
+            display: inline-block;
+        }
+        label {
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea,
+        select {
+            margin-bottom: 8px;
+        }
+        .form-group {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h3>Registrasi</h3>
+        
+        <div class="form-group">
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" placeholder="Nama lengkap..">
+        </div>
+
+        <div class="form-group">
+            <label for="username">Username:</label>
+            <input type="text" id="username" placeholder="Username..">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Your email..">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Passowrd..">
+        </div>
+
+        <div class="form-group">
+            <label>Jenis kelamin:</label>
+            <input type="radio" id="laki" name="jk">
+            <label for="laki">Laki-laki</label>
+            <input type="radio" id="perempuan" name="jk">
+            <label for="perempuan">Perempuan</label>
+        </div>
+
+        <div class="form-group">
+            <label>Hobi :</label>
+            <input type="checkbox" id="menonton" name="hobi">
+            <label for="menonton">Menonton</label>
+            <input type="checkbox" id="olahraga" name="hobi">
+            <label for="olahraga">Olahraga</label>
+            <input type="checkbox" id="shoping" name="hobi">
+            <label for="shoping">Shoping</label>
+        </div>
+
+        <div class="form-group">
+            <label for="agama">Agama:</label>
+            <select id="agama">
+                <option value="islam">Islam</option>
+                <option value="kristen">Kristen</option>
+                <option value="katolik">Katolik</option>
+                <option value="hindu">Hindu</option>
+                <option value="buddha">Buddha</option>
+                <option value="konghucu">Konghucu</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="biografi">Biografi:</label><br>
+            <textarea id="biografi" rows="2" cols="20"></textarea>
+        </div>
+
+        <input type="submit" value="Daftar">
+        <input type="reset" value="Hapus">
+    </div>
+</body>
+</html>
